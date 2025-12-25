@@ -1,21 +1,13 @@
-import { useEffect } from "react";
-import api from "./api/axios";
+import { RouterProvider } from "react-router-dom";
+import router from "./routes";
 
 function App() {
-  useEffect(() => {
-    const pingServer = async () => {
-      try {
-        const res = await api.get("/test/protected");
-        console.log(res.data);
-      } catch (error) {
-        console.error(error.response?.data || error.message);
-      }
-    };
 
-    pingServer();
-  }, []);
-
-  return <h1>Fullstack Playground</h1>;
+  return (
+    <>
+      <RouterProvider router={router} />  
+    </>
+  )
 }
 
 export default App;
