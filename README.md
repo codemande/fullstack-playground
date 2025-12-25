@@ -22,7 +22,6 @@ A growing fullstack practice project built with **React (Vite)** and **Node.js (
 - Frontend: **React**, **Vite**, **Axios**
 - Backend: **Node.js**, **Express**
 - Middleware / tooling: **cors**, **dotenv**, **nodemon**, **ESLint**
-- Optional / future: **JWT**, **MongoDB** / **PostgreSQL**, **Docker**, **Jest**
 
 ---
 
